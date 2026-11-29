@@ -1,20 +1,20 @@
 {
-  "through": "2026-11-22",
-  "crumbs": 3466,
-  "words": 174129,
+  "through": "2026-11-29",
+  "crumbs": 3688,
+  "words": 185530,
   "goal": 25092,
   "record": 25091,
   "dailyPace": 20,
   "weeks": [
-    { "date": "2026-10-18", "count": 140 },
     { "date": "2026-10-25", "count": 195 },
     { "date": "2026-11-01", "count": 208 },
     { "date": "2026-11-08", "count": 187 },
     { "date": "2026-11-15", "count": 147 },
-    { "date": "2026-11-22", "count": 200 }
+    { "date": "2026-11-22", "count": 200 },
+    { "date": "2026-11-29", "count": 222 }
   ],
   "books": [
-    { "title": "The Grapes of Wrath", "author": "John Steinbeck", "words": 169481 },
-    { "title": "Dune", "author": "Frank Herbert", "words": 181493 }
+    { "title": "Dune", "author": "Frank Herbert", "words": 181493 },
+    { "title": "Moby-Dick", "author": "Herman Melville", "words": 206052 }
   ]
 }
