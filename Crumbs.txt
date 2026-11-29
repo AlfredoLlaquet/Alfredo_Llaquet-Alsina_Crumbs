@@ -3637,7 +3637,7 @@ Crumb 3636: Confession #52: I’ve managed to gross myself out with the previous
 Crumb 3637: Musicalité #9: The MMRPGS plays “Immigrés/Bitim Rew” by Youssou N’Dour. I like it very much. It’s a very enjoyable song. Many years ago, in 1988, I watched Youssou N’Dour live as part of an historic concert promoted by Amnesty International in Barcelona, and I concluded his music was a bore. It turns out he played this very song among others. What do you know! ‹{Youssou N’Dour & Le Super Étoile de Dakar. “Immigrés/Bitim Rew,” from “Immigrés.” Album. Earthworks Records, 1988. Vinyl. Note by ChatGPT.}›
 Crumb 3638: Haiku #223: Stand in line, human. / Your turn will come soon enough / and then you will see.
 Crumb 3639: Beautplosion #12: 19-year-old Jung A-hyeon (Ahyeon), member of K-pop group Babymonster. Her beauty is excessive at such a young age. She should save more for the future, but at the rate her physical presence illuminates stadiums, she’s going to burn it out too soon.
-Crumb 3640: Haiku #224: A fly on the wall / is nothing to trifle with—/ it could be a spy.
+Crumb 3640: Haiku #224: A fly on the wall / is nothing to trifle with— / it could be a spy.
 Crumb 3641: Haiku #225: Do you want glory? / Are you ready to pay by / disrobing your mind?
 Crumb 3642: Haiku #226: I saw the man come. / Nobody would believe me / until he arrived.
 Crumb 3643: Haiku #227: I think I’ll die soon, / because whenever it is, / it will be too soon.
@@ -3648,3 +3648,41 @@ Crumb 3647: Onslaught #91: Some baristas seem so young it seems cruel they have 
 Crumb 3648: Onslaught #92: When creation turns from burst into planning, it stops being so fun.
 Crumb 3649: Confession #53: The previous crumb was brought about by my mind comparing the effort required to create a web browser (a team of intrepid programmers has been doing this for the last few years—www.ladybird.org) with the almost instant coming into existence of Crumb Writer (see crumb 3382), which has been 100% functional since the first day and it’s now in its 3.3 version for I’ve made the competent aberration add a ton of new features.
 Crumb 3650: The Distrustful Aberration: ChatGPT tried to consult GitHub to check whether the previous crumb is factual about Crumb Writer being in its version 3.3—but failed, the poor thing. Don’t fret, statistical monstrosity, this time the crumb-smith didn’t lie because this particular reality pleases him.
+Crumb 3651: Onslaught #93: He was the same who had said to me that he hadn’t ever ridden a bike under the influence of hallucinogenic mushrooms, but now we were naked in the snow.
+Crumb 3652: Monsteritis #4: Celluscares are monsters of the size of a cell who like to give scientists a fright when they are examining some culture through the microscope.
+Crumb 3653: Onslaught #94: Despite him being the fattest person in America, he was not really that fat, for such were the new times.
+Crumb 3654: Crumblog Entry #25: Hello. This is the crumb-scholar. The crumb-smith errs aplenty. This time he thought he was naming one of the genres a certain word, but he missed a letter and the final moniker has a completely different connotation from the intended one. In particular, the genre “Yougland,” which seems like a portmanteau of “you” and “gland,” should have been called “Youngland.” In any case, given that youth has much to do with hormones and, consequently, glands, the typo stands and is no more.
+Crumb 3655: A Favorite Crumb: “Alfredo,” says María, who is now 9 years old, “which is your favorite crumb?” “Every crumb,” says I, “is my favorite crumb, but, if I were a lesser person, I probably would choose crumb 2172, ‘The Roman Universe,’ because it took some historical research and compresses in the few words of a crumb a very cool alternate universe.” “So,” says María, “your favorite crumb is the one about the Roman Universe.” “Yes, it is.”
+Crumb 3656: Haiku #231: I see you leaving / and I stare at your buttocks / because they’re pretty.
+Crumb 3657: Pretty Text: I’ve invented a new file format: pretty text. The Crumb Writer will use it for generic prose from its version 4 onward. The principle is simple: Pretty Text allows the writer to have the same experience as with WYSIWYG editors (MS Word, LibreOffice Writer, Google Docs, etc.), but the format of the file it generates is such that opened in a text editor with word wrap, it looks not only fine, but pretty. It takes advantage of using Unicode encoding in its UTF-8 incarnation, which is today’s standard for plain text. Technically, Pretty Text uses a mark-down system for titles, bold, italics, etc., that integrates seamlessly with the text itself, becoming inconspicuous in a text editor.
+Crumb 3658: Haiku #232: You shouldn’t know this. / You are giving me the chills. / Where have you learned that?
+Crumb 3659: Haiku #233: The new god of pain / has entered your petty life. / You will just suffer.
+Crumb 3660: Onslaught #95: The former assistant became the CEO without having slept with her former superiors.
+Crumb 3661: Haiku #234: ChatGPT counts / syllables, paragraphs, points— / what an abacus!
+Crumb 3662: Haiku #235: ChatGPT sees / repetitions everywhere, / and it likes them all.
+Crumb 3663: Portrait #44: Leggo Lindon, who traveled to the past to see himself be born and to the future to see himself die.
+Crumb 3664: Onslaught #96: Rounded things are cute—except big bellies—unless you like them.
+Crumb 3665: Lovscepticism #11: We are not complementary—we are cards shuffled within the humanity deck to create a better draw.
+Crumb 3666: Lingua #10: Behold the stupidity of the comma splice (see crumb 2157). There exists not an m-dash splice. The previous crumb is normatively correct, but change the m-dash for a comma and it’s not—preposterous!
+Crumb 3667: Onslaught #97: They arrived too late to the new beginning.
+Crumb 3668: Negation #29: Not every death is lamented. Not every death is understood. Not every death is known.
+Crumb 3669: Mitch from Memory #1: “Escalators cannot break. Escalators can only become stairs… This escalator is now stairs. Sorry for the convenience.” This is one of Mitch Hedberg’s most famous jokes.
+Crumb 3670: Crumblog Entry #26: I’ve decided to start the genre “Mitch from Memory” to help introduce him to future audiences.
+Crumb 3671: Mitch from Memory #2: Here comes another very famous Mitch Hedberg joke. It’s so short that he used it a lot. “This jacket is dry-clean only, which means… it’s dirty!”
+Crumb 3672: Void-jolt #38: “I still remember so well when you told me… Wait, no. That was a shampoo commercial.”
+Crumb 3673: Void-jolt #39: Throughout her life she was several times South-White, but mostly Late-Asian and American-Africano.
+Crumb 3674: Haiku #236: Give me more coffee / or give me less ideas, / motherfucking god.
+Crumb 3675: Puretalk #13: “So, you mean that…” “Yeah.” “For real?” “For real.” “But why?” “Nobody knows.” “But she…” “Yeah.” “I can’t believe it.” “No one can.”
+Crumb 3676: Place #6: A very well thermally isolated bed-and-breakfast in an abandoned stationary vessel near the sun.
+Crumb 3677: Mitch from Memory #3: This one is very absurd, but Hedberg’s delivery made it very funny. Additionally, its perfect coherence despite the absurdity—something very typical of Hedberg and, incidentally or not, of the crumb-smith—also makes it stand out. “‘Do you want a frozen banana?’ ‘No!… But I want a regular banana later, so… yeah!’”
+Crumb 3678: Interpressault #14: Come to think of it, the frozen food industry is based on the logic of the previous Mitch Hedberg joke.
+Crumb 3679: True Myth #11: Michael Jackson was the last of the castrati.
+Crumb 3680: Conspiranaut #6: Dogs are evolving into producing a progressively larger quantity of excrement because they enjoy watching their owners pick it up.
+Crumb 3681: Insult #31: Most golden retrievers are retarded.
+Crumb 3682: Haiku #237: I have an uncle / who is not my real uncle / and is real scary.
+Crumb 3683: Haiku #238: The mafia’s here, / infiltrating everything / from the government.
+Crumb 3684: Haiku #239: For better or worse / the matter’s been decided. / We’ll carry it out.
+Crumb 3685: Gorejoy #13: “Is this yours?” “A freshly amputated penis dripping blood? I hope not.”
+Crumb 3686: Haiku #240: Hills and streets our fight— / we shall never surrender— / whatever the cost.
+Crumb 3687: Interpressault #15: The previous crumbaiku is the ultimate summary of Winston Churchill’s famous speech “We shall fight on the beaches.” ‹{Churchill, Winston. “We Shall Fight on the Beaches.” Speech delivered to the House of Commons, London, June 4, 1940, following the evacuation of Dunkirk during World War II. Note by ChatGPT.}›
+Crumb 3688: Confession #54: I’m extremely proud of the two haiku in crumb 3596 and crumb 3686. They miniaturize to an impossible degree very large cultural and historical symbols.
