@@ -6,6 +6,8 @@ theme: null
 # Prevent legacy sources and repository-only files from generating output.
 exclude:
   - README.md
+  - AGENTS.md
+  - BETTER_AGENTS.md
   - index.md
   - assets/css/style.scss
   - Gemfile
