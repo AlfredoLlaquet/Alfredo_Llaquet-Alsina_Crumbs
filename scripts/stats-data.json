@@ -1,17 +1,17 @@
 {
-  "through": "2026-11-29",
-  "crumbs": 3688,
-  "words": 185530,
+  "through": "2026-12-06",
+  "crumbs": 3901,
+  "words": 194538,
   "goal": 25092,
   "record": 25091,
   "dailyPace": 20,
   "weeks": [
-    { "date": "2026-10-25", "count": 195 },
     { "date": "2026-11-01", "count": 208 },
     { "date": "2026-11-08", "count": 187 },
     { "date": "2026-11-15", "count": 147 },
     { "date": "2026-11-22", "count": 200 },
-    { "date": "2026-11-29", "count": 222 }
+    { "date": "2026-11-29", "count": 222 },
+    { "date": "2026-12-06", "count": 213 }
   ],
   "books": [
     { "title": "Dune", "author": "Frank Herbert", "words": 181493 },
