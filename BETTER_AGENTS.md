@@ -10,6 +10,14 @@ For every repository change, add a dated entry to the change history describing 
 
 When a tracked file is added, renamed, removed, or given a different purpose, update its row in the file map. Compare the paths with `git ls-files` from the repository root. Keep the opening paragraph of this guide and the single instruction in `AGENTS.md` verbatim.
 
+## Working on the website and Reader
+
+- Follow Alfredo’s current instructions. Keep changes in his repository and treat upstream projects as read-only. Work alone unless Alfredo authorizes more agents. Publish to `main` only when he requests it.
+- Put reliability, speed, and ease of use first. Replace an existing approach when a better one serves readers. Keep related code together, reuse it where practical, and make each part easy for the next maintainer to find. Check how a change affects the rest of the site, including help, saved sessions, and exports.
+- Ask for necessary choices before a long operation starts. Show progress, allow readers to pause, resume, or cancel where applicable, and reuse completed work. Explain errors as they occur, continue whatever can safely proceed, and summarize unresolved problems at the end. Protect readers’ data.
+- Write interface text, comments, commit messages, and documentation in plain American English. Test new behavior and existing features, then review the writing separately. Keep the short `README.md` that links to TheCrumbs.org.
+- Before starting a long unattended job, commit and push the work. Record completed checks, pending tests, obstacles, and next steps here. Add the run number as soon as one is available. When several agents contribute, the coordinating agent must account for everyone’s work.
+
 ## Decisions and maintenance instructions
 
 | Decision | How to apply it |
@@ -22,6 +30,7 @@ When a tracked file is added, renamed, removed, or given a different purpose, up
 | **Check the Sunday preview after the push.** | Open the Cloudflare Pages check for the published commit. If the first check still says it is running, look at all checks for that commit. Verify the preview against the committed homepage, manuscript, figures, and both images. Confirm the Reader links work and that `main` has the same commit as before the update. Record the result and any outstanding checks in the Sunday Protocol companion. |
 | **The volume table lists Internet Archive editions.** | Add the edition’s Archive item link to `index.html`. Record each PDF or MP4 in the file map when its file is added to Git. The homepage links to the video-books separately through the YouTube playlist. |
 | **Reader behavior and its published help belong together.** | When navigation, text or regex search, visits, favorites, or export controls change, update the implementing module and the corresponding help in `Reader/index.html`. Search aliases belong in `Crumbs_Synonyms.txt`. |
+| **Phone hints must leave the controls and the crumb in place.** | Position the yellow labels relative to their buttons in `Reader/reader.css`. Keep the buttons’ margins and tap areas the same with or without labels. When the stylesheet changes, update its `?v=` value in `Reader/index.html` so browsers request the new copy. |
 | **Saved reading history survives new random rounds.** | Keep the complete visit record distinct from the set used by a random round. Preserve older portable sessions when changing `Reader/core.js` or `Reader/session.js`. `Reader/tests/visited.test.mjs` covers migration and round trips. |
 | **Reading and PDF export share literary formatting.** | Keep verse and dialogue breaks in `Reader/core.js` so the reading pane and PDF agree. Preserve explicit list order and repeats in exports and a bookmark for each occurrence. Layout and bookmark behavior are covered in `Reader/tests/pdf.test.mjs`. |
 | **Rights notices have distinct scopes.** | The root `LICENSE` dedicates the literary texts to the public domain. Preserve the PDFKit and font notices with their respective assets under `Reader/pdf-assets/`. |
@@ -33,6 +42,8 @@ sed -e '1s@//@ @' -e 's/—/ /g' -e 's@ / @ @g' Crumbs.txt | wc -w
 ```
 
 The Reader’s two regression suites can be run together with `node --test Reader/tests/*.test.mjs`.
+
+To check the phone hints, open the Reader on a phone or set the browser’s mobile preview to 320 × 568 pixels. Tap the crumb number to hide the labels. Each button and the reading pane should keep the same position and size. Open and close Help to bring the labels back. Tap near the lower edge of the Search button. That first tap must open the search form. Repeat at 568 × 320 pixels. In both orientations, all 16 labels should stay on screen, clear of the icons and one another.
 
 ## Repository file map
 
@@ -153,3 +164,4 @@ These milestones explain the current file layout and maintenance instructions. T
 | 2026-12-13 | The Sunday batch in `index.html` covers crumbs 3,902–4,005. Updated `scripts/stats-data.json`, `img/Progress.jpg`, `img/ProgressP.jpg`, and the alternative text for 4,005 crumbs and 198,648 words. Updated this guide’s opening paragraph and Sunday instructions. After the push, verify the Cloudflare preview as described above. |
 | 2026-12-14 | Restored the original paragraph about Unix-lit in the Appendix of `index.html`. As Alfredo clarified, several elements can express a single idea. Preserve that distinction when editing the Appendix. |
 | 2026-12-14 | At Alfredo’s request, restored the entire Appendix in `index.html` from the version before the Sunday update. Only the December 13 date and the reference and link to crumb 4005 changed. |
+| 2026-12-14 | Removed the extra 14 pixels above the second row of phone buttons in `Reader/reader.css`. Moved Visited below its button to clear the byline and adjusted the other labels for narrow screens and rotation. Updated the stylesheet link in `Reader/index.html`. In Chromium, Firefox, and WebKit, the buttons and reading pane kept their original positions and sizes across 25 simulated phone layouts. |
