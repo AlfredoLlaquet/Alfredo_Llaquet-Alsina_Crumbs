@@ -231,18 +231,19 @@ dialog .dialog-note { margin: 9px 0 0; font-size: 13px; color: var(--muted); }
   body.initial-hints [data-initial-hint]::after {
     content: attr(data-initial-hint); position: absolute; z-index: 3;
     left: 50%; top: calc(50% + 18px); transform: translateX(-50%);
-    padding: 1px 2px; border-radius: 3px; color: #151515; background: #ffdc62;
+    padding: 2px 4px; border-radius: 4px; color: #151515; background: #ffdc62;
     font-size: 9.5px; font-weight: 700; line-height: 1.2; letter-spacing: -.02em;
     white-space: nowrap; pointer-events: none;
   }
   body.initial-hints .text-tools [data-initial-hint]::after,
-  body.initial-hints #reader-help::after { top: auto; bottom: calc(100% + 1px); padding-block: 0; }
+  body.initial-hints #reader-help::after { top: auto; bottom: calc(100% - 2px); }
   body.initial-hints #text-smaller::after { left: auto; right: 1px; transform: none; }
   body.initial-hints #text-larger::after { left: 0; transform: none; }
+  body.initial-hints #reader-help::after { left: calc(50% + 2px); }
 
   /* Keep Visited below the byline. Leave room around Favorites even when the
      phone uses a wide font. One ch is the width of a zero in that font. */
-  body.initial-hints #visited::after { left: auto; right: 12px; transform: none; }
+  body.initial-hints #visited::after { left: auto; right: 10px; transform: none; }
   body.initial-hints #favorites::after { left: calc(50% - 3px); }
   body.initial-hints #to-pdf::after,
   body.initial-hints #load-session::after { left: max(23px, 4ch); }
@@ -259,8 +260,10 @@ dialog .dialog-note { margin: 9px 0 0; font-size: 13px; color: var(--muted); }
   .search-mode-field select { flex: none; width: 100%; }
 }
 @media (max-width: 300px) {
-  body.initial-hints .toolbar-button::after { padding-inline: 1px; }
-  body.initial-hints #search::after { left: -10px; transform: none; }
+  /* The yellow edges can overlap. Keep the letters in Search and Visited clear. */
+  body.initial-hints #search::after { left: -11px; transform: none; }
+  body.initial-hints .toolbar-button:not(#search)::after { translate: 6px; }
+  body.initial-hints #forward::after { left: calc(50% - 1px); }
 }
 @media (max-height: 500px) and (orientation: landscape) {
   .reader-header { padding-top: max(4px, env(safe-area-inset-top, 0px)); }
@@ -269,7 +272,7 @@ dialog .dialog-note { margin: 9px 0 0; font-size: 13px; color: var(--muted); }
   .top-controls .toolbar-button { height: 38px; min-height: 38px; }
   .top-controls .toolbar-button::before { inset-block: 2px; }
   body.initial-hints .text-tools [data-initial-hint]::after,
-  body.initial-hints #reader-help::after { top: 100%; bottom: auto; }
+  body.initial-hints #reader-help::after { top: calc(100% - 2px); bottom: auto; }
   .reader-footer { padding-block: 3px; }
   .reader-footer button { height: 36px; min-height: 36px; }
   .crumb { padding-top: 18px; }
