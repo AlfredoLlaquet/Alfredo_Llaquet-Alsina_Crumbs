@@ -143,7 +143,7 @@ Paths are relative to the repository root. Each PDF and video-book is listed alo
 | XII | 2,751–3,000 | [pdf/Crumbs2751-3000.pdf](pdf/Crumbs2751-3000.pdf) | [video-books/Crumbs2751-3000.mp4](video-books/Crumbs2751-3000.mp4) |
 | XIII | 3,001–3,250 | [pdf/Crumbs3001-3250.pdf](pdf/Crumbs3001-3250.pdf) | [video-books/Crumbs3001-3250.mp4](video-books/Crumbs3001-3250.mp4) |
 
-Volume XIV covers crumbs 3,251–3,500. Its Internet Archive link is in the homepage volume table. The local editions listed above run through Volume XIII.
+The homepage also links to three volumes on the Internet Archive. Volume XIV covers crumbs 3,251–3,500, Volume XV covers 3,501–3,750, and Volume XVI covers 3,751–4,000. The local editions listed above run through Volume XIII.
 
 ## Change history
 
@@ -167,3 +167,4 @@ These milestones explain the current file layout and maintenance instructions. T
 | 2026-12-14 | Removed the extra 14 pixels above the second row of phone buttons in `Reader/reader.css`. Moved Visited below its button to clear the byline and adjusted the other labels for narrow screens and rotation. Updated the stylesheet link in `Reader/index.html`. In Chromium, Firefox, and WebKit, the buttons and reading pane kept their original positions and sizes across 25 simulated phone layouts. |
 | 2026-12-14 | Restored the original padding and rounded corners of all 16 phone hints in `Reader/reader.css`. Adjusted the labels to keep the words legible on narrow screens without moving the buttons. Updated the stylesheet link in `Reader/index.html`. |
 | 2026-12-20 | The Sunday batch in `index.html` covers crumbs 4,006–4,127. The Appendix now explains the return to “emphatic braces” for inline-footnotes in crumb 4047. Updated `scripts/stats-data.json`, `img/Progress.jpg`, `img/ProgressP.jpg`, and the alternative text for 4,127 crumbs and 203,710 words. |
+| 2026-12-22 | Added Internet Archive links for Volumes XV and XVI to the volume table in `index.html` so readers can find crumbs 3,501–4,000. Updated the volume ranges in this guide. |
